@@ -23,12 +23,8 @@
 想要单文件 exe 的话，可选双击 `build.bat` 本地打包生成 `UniversalDownloader.exe`，不打包也能正常使用。
 
 ## 说明
-
-仓库里只有源码和脚本（每个文件都小于 25MB）；打包好的 exe 体积较大，不放仓库，需要的话走 Releases 或本地打包。
-
 基于开源项目 yt-dlp。仅供个人学习使用，请只下载自己有权保存的内容，遵守当地法律法规与平台条款。
 
-## English
 
 Universal Video Downloader (Windows desktop). Supports 1000+ sites covered by yt-dlp (YouTube / Bilibili / Douyin / X / TikTok / Instagram, etc.). Watermark-free original streams, multiple quality options up to the highest available, custom download range, audio-only MP3/M4A, and downloads are converted to universal H.264 MP4 so they play directly. No file-size limit.
 
