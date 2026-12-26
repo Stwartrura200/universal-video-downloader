@@ -20,11 +20,11 @@
 2. 解压后双击 `START.bat`（或 `双击启动.bat`），首次自动装组件（只一次），以后双击直接打开
 3. 贴链接 → 解析 → 选清晰度、时段、登录状态 → 下载（右上角可切换中文 / English，下次打开自动保持）
 
-想要单文件 exe 的话，可选双击 `build.bat` 本地打包生成 `UniversalDownloader.exe`，不打包也能正常使用。
+想要快捷方式的话，可以双击build.bat 等半分钟左右在本地打包完成会跳出来一个点任意键继续，这时候不用管，直接关掉,会出来universaldown Loader.exe文件夹 剪切到桌面就是快捷方式了
 
 ## 说明
 基于开源项目 yt-dlp。仅供个人学习使用，请只下载自己有权保存的内容，遵守当地法律法规与平台条款。
-
+Based on the open-source project yt-dlp. For personal learning use only. Please only download content you have the right to save, and comply with local laws and platform terms.
 
 Universal Video Downloader (Windows desktop). Supports 1000+ sites covered by yt-dlp (YouTube / Bilibili / Douyin / X / TikTok / Instagram, etc.). Watermark-free original streams, multiple quality options up to the highest available, custom download range, audio-only MP3/M4A, and downloads are converted to universal H.264 MP4 so they play directly. No file-size limit.
 
